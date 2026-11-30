@@ -1,5 +1,21 @@
 # Changelog / 變更記錄
 
+## 1.0.9
+
+- New Record button in the color editor: captures the browser tab after a 3-second countdown and saves an mp4 (webm if the browser cannot record mp4) next to your model file. Needs Chrome or Edge; the browser asks you to allow sharing the tab.
+- The Preview panel's state is saved next to the model file and restored the next time you open it.
+- Color projection: a camera-tilt option for four-view images shot slightly from above (command line `--color-tilt`, default automatic), and faces that land just outside the silhouette are rescued.
+- Objects: edge-aware smoothing, removal of isolated specks, and blended-color halos along color boundaries (for example window frame against glass) are folded back into the two neighboring colors.
+- Fixed: button labels in the dent-scan area of the color editor were cut off.
+- A discrete AMD Radeon card now gets its own message: AI generation still needs NVIDIA.
+
+- 色彩編輯器新增錄影按鈕：倒數 3 秒後錄下瀏覽器分頁，存成 mp4（瀏覽器不支援 mp4 時存 webm），放在模型檔旁邊。需要 Chrome 或 Edge，瀏覽器會問你是否允許分享這個分頁。
+- 預覽面板的狀態會存在模型檔旁邊，下次開啟自動還原。
+- 上色投影：新增相機俯角選項（給略從上往下拍的四視圖；命令列 `--color-tilt`，預設自動），並救回投影在剪影外幾個像素的面。
+- 器物：邊緣感知平滑、清掉零星雜點，色界上的混色暈（例如窗框與玻璃交界）併回兩側的顏色。
+- 修正：色彩編輯器凹陷掃描區的按鈕文字被截。
+- 偵測到獨立 AMD Radeon 顯卡時顯示專屬訊息：AI 生成仍需要 NVIDIA。
+
 ## 1.0.8
 
 - New Preview panel in the color editor (view only, exported files are unchanged): section view along X / Y / Z, show or hide parts, single-color view, exploded view, and playback (turntable, explode pulse, section sweep) with speed sliders.

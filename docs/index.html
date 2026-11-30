@@ -65,8 +65,8 @@ html[lang="en"] [data-l="en"],html[lang="zh-Hant"] [data-l="zh"]{display:revert}
   <p class="lead" data-l="zh">Windows 10／11 免費使用。輸出給切片軟體的 STL 與多色 3MF。免註冊、無遙測、不上傳任何東西。</p>
   <a class="btn" href="https://github.com/MeshLayerStudio-crypto/meshlayer-studio/releases/latest"><span data-l="en">Download for Windows</span><span data-l="zh">下載 Windows 版</span></a>
   <a class="btn alt" href="https://github.com/MeshLayerStudio-crypto/meshlayer-studio"><span data-l="en">GitHub</span><span data-l="zh">GitHub</span></a>
-  <p class="note" data-l="en">Version 1.0.8 · about 113 MB · please verify the SHA-256 on the release page.</p>
-  <p class="note" data-l="zh">版本 1.0.8 · 約 113 MB · 請核對發布頁上的 SHA-256。</p>
+  <p class="note" data-l="en">Version 1.0.9 · about 113 MB · please verify the SHA-256 on the release page.</p>
+  <p class="note" data-l="zh">版本 1.0.9 · 約 113 MB · 請核對發布頁上的 SHA-256。</p>
 </div>
 
 <section>
@@ -80,8 +80,8 @@ html[lang="en"] [data-l="en"],html[lang="zh-Hant"] [data-l="zh"]{display:revert}
   <p data-l="zh">內建的 3D 上色編輯器：直接在模型上刷色、填充、替換線材顏色，再存成多色 3MF。在你的瀏覽器開啟、全程在自己的電腦上執行，不上傳任何東西。</p>
   <img data-l="en" src="media/06_color_editor_en.png" alt="Color editor: the sample bowl painted blue with the bucket fill tool" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px">
   <img data-l="zh" src="media/06_color_editor_zh-Hant.png" alt="上色編輯器：用填充桶把範例碗塗成藍色" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px">
-  <p data-l="en" style="margin-top:16px">New in 1.0.8: a Preview panel for looking inside and around the model without changing the files you export. Cut a section along X, Y or Z, show or hide parts, view a single filament color, pull multi-part models apart in an exploded view, and play a turntable, explode pulse or section sweep.</p>
-  <p data-l="zh" style="margin-top:16px">1.0.8 新增：預覽面板，不改動輸出的檔案，就能看模型的內部與各零件。可沿 X、Y、Z 剖面、顯示或隱藏零件、只看單一線材色、用爆炸圖把多零件模型拉開，並播放轉盤旋轉、爆炸圖呼吸或剖面掃過。</p>
+  <p data-l="en" style="margin-top:16px">New in 1.0.9: a Record button in the color editor captures the browser tab (3-second countdown) and saves an mp4 next to your model file. Color projection also gets a camera-tilt option for slightly top-down four-view images, rescues faces that land just outside the silhouette, and, for objects, cleans up specks and blended-color halos along color boundaries (for example window frame against glass).</p>
+  <p data-l="zh" style="margin-top:16px">1.0.9 新增：色彩編輯器的錄影按鈕，倒數 3 秒後錄下瀏覽器分頁，存成 mp4 放在模型檔旁邊。上色投影也新增相機俯角選項（給略從上往下拍的四視圖）、救回投影在剪影外幾個像素的面；器物模式另外清掉零星雜點與色界的混色暈（例如窗框與玻璃交界）。</p>
   <img data-l="en" src="media/07_preview_en.png" alt="Preview panel: the sample bowl cut by a section, with its text part pulled away in an exploded view" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px">
   <img data-l="zh" src="media/07_preview_zh-Hant.png" alt="預覽面板：範例碗被剖面切開，文字零件以爆炸圖拉開" style="width:100%;height:auto;border:1px solid var(--line);border-radius:10px">
 </section>
@@ -113,14 +113,14 @@ html[lang="en"] [data-l="en"],html[lang="zh-Hant"] [data-l="zh"]{display:revert}
 <section>
   <h2 data-l="en">Download and first run</h2><h2 data-l="zh">下載與第一次使用</h2>
   <ol data-l="en">
-    <li>Download <code>MeshLayerStudio_1.0.8_win64.zip</code> from the release page.</li>
-    <li>Verify it (recommended):<pre>Get-FileHash .\MeshLayerStudio_1.0.8_win64.zip -Algorithm SHA256</pre></li>
+    <li>Download <code>MeshLayerStudio_1.0.9_win64.zip</code> from the release page.</li>
+    <li>Verify it (recommended):<pre>Get-FileHash .\MeshLayerStudio_1.0.9_win64.zip -Algorithm SHA256</pre></li>
     <li>Unzip anywhere — keep <code>MeshLayerStudio.exe</code> and <code>_internal</code> together — and run the exe.</li>
     <li>If SmartScreen appears the program is not code-signed yet. After the SHA-256 matches, choose <strong>More info → Run anyway</strong>.</li>
   </ol>
   <ol data-l="zh">
-    <li>到發布頁下載 <code>MeshLayerStudio_1.0.8_win64.zip</code>。</li>
-    <li>建議驗證：<pre>Get-FileHash .\MeshLayerStudio_1.0.8_win64.zip -Algorithm SHA256</pre></li>
+    <li>到發布頁下載 <code>MeshLayerStudio_1.0.9_win64.zip</code>。</li>
+    <li>建議驗證：<pre>Get-FileHash .\MeshLayerStudio_1.0.9_win64.zip -Algorithm SHA256</pre></li>
     <li>解壓縮到任一資料夾（<code>MeshLayerStudio.exe</code> 與 <code>_internal</code> 要放在一起）後執行。</li>
     <li>若出現 SmartScreen，是因為程式尚未簽章。<strong>核對 SHA-256 相符後</strong>，選「其他資訊 → 仍要執行」。</li>
   </ol>
