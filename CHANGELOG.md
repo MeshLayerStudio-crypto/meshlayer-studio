@@ -1,5 +1,17 @@
 # Changelog / 變更記錄
 
+## 1.0.10
+
+- Fixed: in the color editor, Split into parts, Suggest cuts, Check cut, Subdivide, Decimate, ear swap and tube removal failed with "Unexpected token '<' … is not valid JSON" after many edits. A long edit history made the request header too large for the local server; large parameters now travel in the request body.
+- Fixed: garbled text in the AI installer window (mixed UTF-8 and system code page output), and progress bars no longer swallow the log.
+- Improved: the large AI model download shows real progress (GB and MB/s) and says so if it stalls, instead of sitting at 0%. `hf_xet` is installed for faster, resumable downloads.
+- Includes everything from 1.0.9.
+
+- 修正：色彩編輯器編輯很多次之後，拆件、建議切點、檢查切法、自動細分、減面、耳朵替換與移除凸出物會出現「Unexpected token '<' … is not valid JSON」。編輯歷史太長會讓本機伺服器拒收請求標頭；現在大的參數改放在請求內容裡。
+- 修正：AI 安裝視窗的亂碼（UTF-8 與系統碼頁混合），進度列也不再吞掉記錄。
+- 改進：大型 AI 模型下載會顯示實際進度（GB 與 MB/s），停住時會明說，不再停在 0%。並安裝 `hf_xet` 讓下載更快、可續傳。
+- 包含 1.0.9 的所有內容。
+
 ## 1.0.9
 
 - New Record button in the color editor: captures the browser tab after a 3-second countdown and saves an mp4 (webm if the browser cannot record mp4) next to your model file. Needs Chrome or Edge; the browser asks you to allow sharing the tab.
